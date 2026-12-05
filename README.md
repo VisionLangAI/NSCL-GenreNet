@@ -103,6 +103,3 @@ Narrative cues removed, narrative consistency loss removed, contrastive module r
 | `genre_tsne.png` | Proposed model embedding visualization |
 | Model-specific fold and test directories | Checkpoints, training histories, predictions, metrics and lexical scaling arrays |
 | `NSCL-GenreNet/test/cue_contribution.csv` | Normalized cue-masking predictive sensitivity |
-
-
-y reported manuscript result.
